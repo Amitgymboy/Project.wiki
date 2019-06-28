@@ -9,4 +9,5 @@ The stake and the sword will damage the vampire meaning it will lose a live mayb
 ## Space invaders(not really)
 This game will involve the player that is a spaceship that has to shoot the planets that are incoming from all sides of the form like the top, bottom, left and right.But there will be planets where the spaceship can not shoot down so  the spaceship will have to dodge it.This can also work with the other planets that are going towards the player.There will be a certain amount of lives and there will be a spot where the player can enter there name.with the bigger planets if the spaceship doesn't dodge them it can lose more a 1 live making it harder for the player.
 
-Add more games 
+## Add more
+Blah Blah Blah Blah
